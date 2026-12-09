@@ -13,7 +13,7 @@ Operator: taka84104a
 Contact: taka84104a@gmail.com
 </li></ul>
 <h2>1. Overview</h2>
-<p>Koi Life ("the App") does not require an account. The operator does not collect your name, email address, or phone number.<br>The only information the App sends off your device is (a) what is sent to the advertising provider to show ads (Sections 6 and 7),<br>(b) a location lookup used to name your in-game shop (Section 3), (c) what is sent to Google to show the map of nearby shops (Section 3),<br>(d) a weather lookup for the clouds reflected on the water (Section 3; rounded coordinates only), (e) downloading background images from a delivery server (Section 4; the image URL and connection information only), and (f) your ranking records (domestic and world rankings), <strong>only if you agree</strong> (Section 5).</p>
+<p>Koi Life ("the App") does not require an account. The operator does not collect your name, email address, or phone number. The only information the App sends off your device is (a) what is sent to the advertising provider to show ads (Sections 6 and 7), (b) a location lookup used to name your in-game shop (Section 3), (c) what is sent to Google to show the map of nearby shops (Section 3), (d) a weather lookup for the clouds reflected on the water (Section 3; rounded coordinates only), (e) downloading background images from a delivery server (Section 4; the image URL and connection information only), and (f) your ranking records (domestic and world rankings), <strong>only if you agree</strong> (Section 5).</p>
 <h2>2. Information stored only on your device</h2>
 <p>The following is stored only on your device. It is not sent to the operator (except part of your ranking records, which are sent only if you agree: Section 5.1).</p>
 <ul><li>
@@ -23,39 +23,39 @@ Each pond's appearance settings (background, water color, and so on). For backgr
 </li><li>
 The region name used for the in-game "Koi Shop" name, and the last location that was obtained (latitude and longitude) (Section 3)
 </li></ul>
-<p>This data is deleted when you uninstall the App or clear its data in your device settings.<br>On devices where Android Backup is turned on, this data may be backed up to your Google Account<br>(whether and where it is backed up depends on your device and Google Account settings).</p>
+<p>This data is deleted when you uninstall the App or clear its data in your device settings. On devices where Android Backup is turned on, this data may be backed up to your Google Account (whether and where it is backed up depends on your device and Google Account settings).</p>
 <h2>3. Location</h2>
 <ul><li>
 Using your location is optional. The App works without it (the shop is simply named after the country set on your device).
 </li><li>
 When you open the "Koi Shop" tab, the App obtains your <strong>precise location</strong> once, to name the shop
-<br>(for example, the name of your city or ward). If you allow only approximate location, the App uses that instead
-<br>(accurate to a few kilometers). The App asks for the permission (ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION); you can
-<br>choose precise or approximate in the system dialog.
+ (for example, the name of your city or ward). If you allow only approximate location, the App uses that instead
+ (accurate to a few kilometers). The App asks for the permission (ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION); you can
+ choose precise or approximate in the system dialog.
 </li><li>
 The location you allow is not sent to the operator. On your device, the App stores: the region name as text, an ID of the nearest town, the <strong>last location that was obtained (latitude and longitude)</strong>, and coordinates rounded to 0.1 degree (about 11 km; used for the weather, see below).
-<br>The last location is used, when you open the map, to show the center of the map until your current location has been obtained.
-<br>This stays only on your device and is deleted when you uninstall the App or clear its data in your device settings (on devices where Android Backup is turned on, it may be backed up; see Section 2).
+ The last location is used, when you open the map, to show the center of the map until your current location has been obtained.
+ This stays only on your device and is deleted when you uninstall the App or clear its data in your device settings (on devices where Android Backup is turned on, it may be backed up; see Section 2).
 </li><li>
 The nearest town is looked up on your device from a list of the world's towns bundled with the App (GeoNames, CC BY 4.0, <a href="https://www.geonames.org/">https://www.geonames.org/</a> ). Your location is not sent anywhere for this lookup.
 </li><li>
 To convert a location into a region name, the App uses Android's standard Geocoder. To do this, your device's location service
-<br>(provided by Google or others) may receive your location. It is not sent to the operator.
+ (provided by Google or others) may receive your location. It is not sent to the operator.
 </li><li>
 <strong>Map of nearby shops</strong> (menu "Koi Shop Map"): while the map is open, the App obtains your location every few seconds (at the accuracy you allowed) to show your position and to calculate (on your device) the range of nearby shops. It stops when you close the map or the screen goes to the background.
-<br>If the location permission is off, the App shows the permission request. Even if you do not allow it, the map opens at the last known location (or the center of your current shop).
-<br>The map is shown with Google Maps (Google Maps SDK for Android). The App itself draws your position, and the App does not send your current location to Google, but because the map shows the area around you, the approximate place becomes known to Google through the requests for that part of the map. Google handles information such as your IP address and device and app information (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> ).
+ If the location permission is off, the App shows the permission request. Even if you do not allow it, the map opens at the last known location (or the center of your current shop).
+ The map is shown with Google Maps (Google Maps SDK for Android). The App itself draws your position, and the App does not send your current location to Google, but because the map shows the area around you, the approximate place becomes known to Google through the requests for that part of the map. Google handles information such as your IP address and device and app information (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> ).
 </li><li>
 <strong>Weather for the clouds reflected on the water</strong> (2026-11-06; the Japan Meteorological Agency in Japan since 2026-11-21): when the location above has been obtained, the App keeps only the <strong>coordinates rounded to 0.1 degree (about 11 km)</strong> on your device.
 <ul><li>
 <strong>In Japan</strong> (an AMeDAS observation station of the Japan Meteorological Agency is nearby), about every 20 minutes the App receives the AMeDAS observation data published by the Japan Meteorological Agency (<a href="https://www.jma.go.jp/">https://www.jma.go.jp/</a> ; the latest observations of all of Japan and the list of stations),
-<br>chooses the nearest stations on your device, and decides the clouds, rain, snow and wind from precipitation, temperature, wind and sunshine duration. <strong>Your coordinates are not sent to the Japan Meteorological Agency for this.</strong>
-<br>Only your IP address as part of the connection and the App's name (User-Agent) reach it.
+ chooses the nearest stations on your device, and decides the clouds, rain, snow and wind from precipitation, temperature, wind and sunshine duration. <strong>Your coordinates are not sent to the Japan Meteorological Agency for this.</strong>
+ Only your IP address as part of the connection and the App's name (User-Agent) reach it.
 </li><li>
 <strong>Outside Japan</strong>, about once an hour the App sends the rounded coordinates to the weather forecast API of the Norwegian Meteorological Institute (MET Norway, <a href="https://api.met.no/">https://api.met.no/</a> ) to receive the current cloud cover, wind speed, wind direction and weather symbol.
-<br>What is sent to MET Norway is the rounded coordinates, the App's name (User-Agent), and your IP address as part of the connection. Your name, device identifiers and advertising ID are not sent.
-<br>Without the location permission, no weather is requested and the clouds are shown at a fixed amount (the color changes with the time of day work without a location).
-<br>Neither the coordinates nor the weather reach the operator. The source of the weather data is credited in the App under "About this app".
+ What is sent to MET Norway is the rounded coordinates, the App's name (User-Agent), and your IP address as part of the connection. Your name, device identifiers and advertising ID are not sent.
+ Without the location permission, no weather is requested and the clouds are shown at a fixed amount (the color changes with the time of day work without a location).
+ Neither the coordinates nor the weather reach the operator. The source of the weather data is credited in the App under "About this app".
 </li></ul>
 </li><li>
 You can revoke the location permission at any time in your device settings.
@@ -65,11 +65,11 @@ You can revoke the location permission at any time in your device settings.
 <strong>Background images:</strong> The images used for a pond's background are the standard images bundled with the App and images the operator placed on a delivery server (Cloudflare Pages of Cloudflare, Inc.; <a href="https://koi-life-bg.pages.dev/">https://koi-life-bg.pages.dev/</a> ). The App does not use images from your device's gallery (photos) and does not access your whole photo library.
 <ul><li>
 <strong>Downloading</strong> (since 2026-11-18): when you choose a background image set other than the bundled one in the pond appearance editor, the App downloads only the images of the layers you chose (bottom, underwater obstacles, floating objects, overhanging branches) from the delivery server and stores them on your device.
-<br>When you open the screen for choosing an image set, the App fetches the list of images (the catalog, set names and small preview images). Even after the chosen images are complete, the App fetches the catalog about once every 6 hours to check for updates. If the connection is unavailable, the bundled standard images are shown.
+ When you open the screen for choosing an image set, the App fetches the list of images (the catalog, set names and small preview images). Even after the chosen images are complete, the App fetches the catalog about once every 6 hours to check for updates. If the connection is unavailable, the bundled standard images are shown.
 </li><li>
 <strong>What reaches the delivery server:</strong> the URL of the image (the set name and the image file name), your IP address as part of the connection, and a fixed identification that is only the app name (User-Agent; it does not include your device model, OS version, or the app version).
-<br><strong>Your name, location, device identifiers, advertising ID, and information about your ponds and koi are not sent.</strong> The delivery provider (Cloudflare) handles information such as your IP address to provide and secure the connection (<a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a> ).
-<br>The operator does not obtain your name or contact details through this.
+ <strong>Your name, location, device identifiers, advertising ID, and information about your ponds and koi are not sent.</strong> The delivery provider (Cloudflare) handles information such as your IP address to provide and secure the connection (<a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a> ).
+ The operator does not obtain your name or contact details through this.
 </li></ul>
 </li><li>
 <strong>Accelerometer:</strong> Used to shift the display slightly as you tilt the device. Values are neither stored nor transmitted.
@@ -78,26 +78,26 @@ You can revoke the location permission at any time in your device settings.
 <h3>5.1 Rankings (optional; only if you agree)</h3>
 <ul><li>
 The first time you open "My country" or "World" in the Rankings, the App asks for your agreement. <strong>Only if you agree</strong>, it sends the
-<br>following to Google Firebase (Anonymous Authentication and Cloud Firestore). If you do not agree, nothing is sent ("Only me" works
-<br>entirely on your device).
+ following to Google Firebase (Anonymous Authentication and Cloud Firestore). If you do not agree, nothing is sent ("Only me" works
+ entirely on your device).
 <ul><li>
 <strong>Sent:</strong> a random anonymous ID created for your device (Firebase Anonymous Authentication; it is not linked to your name or email
-<br>address), your top 3 koi in each Rankings category (variety, the random seed that determines its appearance, numbers describing the body, age, generation and whether it was bred, and the category value), and the
-<br>country code of your device's region setting (for example JP; used for the "My country" ranking).
+ address), your top 3 koi in each Rankings category (variety, the random seed that determines its appearance, numbers describing the body, age, generation and whether it was bred, and the category value), and the
+ country code of your device's region setting (for example JP; used for the "My country" ranking).
 </li><li>
 <strong>Not sent:</strong> names you gave your koi, your location, personal information such as your name, email address, or phone number,
-<br>or your advertising ID.
+ or your advertising ID.
 </li></ul>
 </li><li>
 Records you send are shown in other players' Rankings (the anonymous ID is not shown). They are stored in a Firebase project managed
-<br>by the operator (on Google's servers; the data is stored in Japan (Tokyo)), and the operator can view them.
+ by the operator (on Google's servers; the data is stored in Japan (Tokyo)), and the operator can view them.
 </li><li>
 <strong>Deleting:</strong> "Stop sending and delete my records" at the bottom of the Rankings deletes your records and your anonymous account from
-<br>the server and stops sending. <strong>Uninstalling the App alone does not delete the records on the server.</strong> Because the operator cannot identify
-<br>you from the anonymous ID, the operator cannot look up and delete an individual user's records either. Please use this action first.
+ the server and stops sending. <strong>Uninstalling the App alone does not delete the records on the server.</strong> Because the operator cannot identify
+ you from the anonymous ID, the operator cannot look up and delete an individual user's records either. Please use this action first.
 </li><li>
 For these requests, Google Firebase handles information needed for communication, such as your IP address
-<br>(<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>).
+ (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>).
 </li><li>
 <strong>Checking that requests come from the genuine App:</strong> for ranking requests the App uses Firebase App Check (in the released app, Google Play's Play Integrity) to confirm that the request comes from the genuine App. To do this, Google handles information used to check the state of the App and the device.
 </li></ul>
@@ -108,15 +108,15 @@ For these requests, Google Firebase handles information needed for communication
 The App shows <strong>rewarded ads</strong> served by Google LLC's advertising service (AdMob) so you can earn in-game money by watching an ad.
 </li><li>
 To deliver ads, measure their performance, and prevent fraud, Google collects and uses information from your device such as your advertising ID
-<br>(Android Advertising ID), IP address, device and OS information, app information, and records of ad impressions and interactions.
-<br>Google handles this information under Google's Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) and its advertising
-<br>explanation (<a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>).
+ (Android Advertising ID), IP address, device and OS information, app information, and records of ad impressions and interactions.
+ Google handles this information under Google's Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) and its advertising
+ explanation (<a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>).
 </li><li>
 <strong>Advertising ID controls:</strong> In your device settings (Privacy → Ads) you can delete your advertising ID or opt out of personalized ads.
 </li><li>
 <strong>Users in the European Economic Area (EEA), the United Kingdom, and Switzerland:</strong> The App asks for the consent needed to show ads through
-<br>Google's consent tool (User Messaging Platform). If you do not consent, ads may not be shown. You can change or withdraw your choice at any time from the menu item
-<br>"Ad privacy settings" (shown only in those regions).
+ Google's consent tool (User Messaging Platform). If you do not consent, ads may not be shown. You can change or withdraw your choice at any time from the menu item
+ "Ad privacy settings" (shown only in those regions).
 </li><li>
 The in-game reward for watching an ad is granted only when an ad is actually shown.
 </li></ul>
@@ -132,7 +132,7 @@ The in-game reward for watching an ad is granted only when an ad is actually sho
 </tbody></table></div>
 <p>Apart from the above, the App does not send information.</p>
 <h2>8. Sharing with third parties</h2>
-<p>The operator does not hold personal information such as your name or contact details. Ranking records (koi numbers and a country code<br>tied to an anonymous ID) are stored in a Firebase project managed by the operator and shown in other players' Rankings. Except for the<br>transfers to the advertising provider, Firebase (Google), the weather provider (MET Norway), and the background image delivery provider (Cloudflare) described above, nothing is shared with third parties.</p>
+<p>The operator does not hold personal information such as your name or contact details. Ranking records (koi numbers and a country code tied to an anonymous ID) are stored in a Firebase project managed by the operator and shown in other players' Rankings. Except for the transfers to the advertising provider, Firebase (Google), the weather provider (MET Norway), and the background image delivery provider (Cloudflare) described above, nothing is shared with third parties.</p>
 <h2>9. Children's privacy</h2>
 <p>The App is not directed at children under 13. The operator does not knowingly collect personal information from children under 13. If you are a parent or guardian and become aware that your child under 13 uses the App, please contact us at the address below.</p>
 <h2>10. Your rights and deleting data</h2>
@@ -140,16 +140,16 @@ The in-game reward for watching an ad is granted only when an ad is actually sho
 You can delete the data on your device by uninstalling the App or clearing its data in your device settings.
 </li><li>
 You can delete your ranking records (Section 5.1) at any time with "Stop sending and delete my records" in the App. The operator
-<br>does not hold personal information such as your name and cannot identify an individual user from the anonymous ID, so there is no other
-<br>data the operator can disclose, correct, or delete on request.
-<br>You can review and manage advertising-related information held by Google in your Google Account settings (<a href="https://myaccount.google.com/">https://myaccount.google.com/</a>).
+ does not hold personal information such as your name and cannot identify an individual user from the anonymous ID, so there is no other
+ data the operator can disclose, correct, or delete on request.
+ You can review and manage advertising-related information held by Google in your Google Account settings (<a href="https://myaccount.google.com/">https://myaccount.google.com/</a>).
 </li><li>
 If you are in the EEA or the UK, you have rights under the GDPR (access, rectification, erasure, restriction, objection, and withdrawal of consent).
-<br>You can withdraw consent from the menu item "Ad privacy settings".
+ You can withdraw consent from the menu item "Ad privacy settings".
 </li><li>
 If you have questions, please contact us at the address below.
 </li></ul>
 <h2>11. Changes to this policy</h2>
 <p>If we change this policy, we will announce it in the App or on the page where it is distributed, and update the "Last updated" date.</p>
 <h2>12. Contact</h2>
-<p>taka84104a<br>taka84104a@gmail.com</p></body></html>
+<p>taka84104a taka84104a@gmail.com</p></body></html>
