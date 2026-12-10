@@ -6,7 +6,7 @@ th,td{border:1px solid #cfd8d5;padding:.5em .6em;vertical-align:top;text-align:l
 .nav{font-size:.9rem;margin-bottom:1em}</style></head><body><div class="nav"><a href="ja.html">日本語</a></div><h1>Privacy Policy</h1>
 <p>App: Koi Life (package name <code>com.taka84104a.nishikigoi</code>)</p>
 <ul><li>
-Last updated: December 9, 2026
+Last updated: December 10, 2026
 </li><li>
 Operator: taka84104a
 </li><li>
@@ -32,6 +32,8 @@ When you open the "Koi Shop" tab, the App obtains your <strong>precise location<
  (for example, the name of your city or ward). If you allow only approximate location, the App uses that instead
  (accurate to a few kilometers). The App asks for the permission (ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION); you can
  choose precise or approximate in the system dialog.
+</li><li>
+While the "Koi Shop" pond is shown as your live wallpaper, the App also obtains your location, for the same purpose (updating the shop name), at most about once a minute, and only while the wallpaper is visible (each attempt ends within about 15 seconds). It does not obtain your location while the wallpaper is not visible (for example, when the screen is off or another app is in the foreground).
 </li><li>
 The location you allow is not sent to the operator. On your device, the App stores: the region name as text, an ID of the nearest town, the <strong>last location that was obtained (latitude and longitude)</strong>, and coordinates rounded to 0.1 degree (about 11 km; used for the weather, see below).
  The last location is used, when you open the map, to show the center of the map until your current location has been obtained.
@@ -123,7 +125,7 @@ The in-game reward for watching an ad is granted only when an ad is actually sho
 <h2>7. Information sent off your device</h2>
 <div class="tw"><table><thead><tr><th>Recipient</th><th>Information</th><th>Purpose</th></tr></thead><tbody>
 <tr><td>Google LLC (AdMob)</td><td>Advertising ID, IP address, device and OS information, app information, records of ad impressions and interactions</td><td>Ad delivery, performance measurement, fraud prevention</td></tr>
-<tr><td>Location services provided by Google or others (Android's built-in feature)</td><td>Precise or approximate location (only if you allow it and open the Shop tab)</td><td>Converting a location into a region name (shop name)</td></tr>
+<tr><td>Location services provided by Google or others (Android's built-in feature)</td><td>Precise or approximate location (only if you allow it, and when you open the Shop tab or while the wallpaper showing the Shop pond is visible)</td><td>Converting a location into a region name (shop name)</td></tr>
 <tr><td>Google LLC (Google Maps SDK; map of nearby shops)</td><td>The area being displayed, your IP address, and device and app information, as part of loading the map (when you open the map; the App does not send your current location itself)</td><td>Showing the map</td></tr>
 <tr><td>Japan Meteorological Agency (AMeDAS observation data, www.jma.go.jp; in Japan)</td><td><strong>No coordinates are sent.</strong> The App's name (User-Agent) and your IP address as part of the connection (about every 20 minutes; only if the location permission was granted)</td><td>Getting the current weather (precipitation, temperature, wind, sunshine duration) for the clouds, rain, snow and wind in the pond</td></tr>
 <tr><td>Norwegian Meteorological Institute (MET Norway, api.met.no; outside Japan)</td><td>Coordinates rounded to 0.1 degree (about 11 km), the App's name (User-Agent), and your IP address as part of the connection (only if the location permission was granted; about once an hour)</td><td>Getting the current weather (cloud cover, wind) for the clouds reflected on the water</td></tr>
